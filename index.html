@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Pocket Universe</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Load Three.js from CDN -->
+    <script async src="https://unpkg.com/es-module-shims@1.6.3/dist/es-module-shims.js"></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.150.1/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.150.1/examples/jsm/"
+        }
+      }
+    </script>
+</head>
+<body>
+    <div id="game-container"></div>
+    
+    <div id="ui-layer">
+        <div id="top-bar">
+            <div class="resource">
+                <span class="icon">⚡</span>
+                <span id="energy-display">0</span>
+            </div>
+            <div class="resource">
+                <span class="icon">⚛️</span>
+                <span id="matter-display">0</span>
+            </div>
+        </div>
+        
+        <div id="center-message">
+            <p>Tap to gather Energy</p>
+        </div>
+
+        <div id="bottom-bar">
+            <button id="btn-create" class="nav-btn active">Create</button>
+            <button id="btn-upgrades" class="nav-btn">Upgrades</button>
+            <button id="btn-universe" class="nav-btn">Universe</button>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
